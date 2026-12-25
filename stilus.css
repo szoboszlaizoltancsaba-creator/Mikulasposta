@@ -18,6 +18,10 @@ header{
 main{
     width: 60%;
     margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
 }
 
 footer{
@@ -63,10 +67,12 @@ a{
 
 section{
     display: flex;
-    justify-content: space-between;
+    /*justify-content: space-between;*/
     align-items: center;
+    gap: 50px;
     background-color:#FFFAF0;
     width: 80%;
+    border: #C7C0AF 2px solid;
 }
 img{
     width: auto;
@@ -74,4 +80,18 @@ img{
 }
 .vilagoszold-tarolo{
     background-color: #E2E8D5;
+    padding: 5px;
+    border-radius: 5px;
+    color:#406754;
+    font-weight: 500;
+}
+
+button{
+    background-color: #406754;
+    color: #F5EFDF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: underline;
 }
