@@ -1,16 +1,59 @@
 body{
     background-color: #F5EFDF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
 }
+
+
+header{
+    background-color: #F5EFDF;
+    padding: 20px;
+    width: 60%;
+}
+
+
+main{
+    width: 60%;
+    margin: 0 auto;
+}
+
+footer{
+    background-color: #F5EFDF;
+    padding: 20px;
+    width: 60%;
+}
+
+
 
 h1{
     color: #842637;
-    font-family: 'Arial', sans-serif;
+    font-family: 'Times New Roman', serif;
+    font-size: 48px;
 }
 
 p{
     color: #545952;
-    font-family: 'Verdana', sans-serif;
+    font-family: 'Times New Roman', serif;
     line-height: 1.6;
+}
+hr{
+    border: none;
+    height: 3px;
+    background-color:#842637;
+   
+}
+
+
+.nav-links{
+    gap: 10px;
+    display: flex;
+}
+
+.nav-links a{
+    text-decoration: underline;
 }
 
 a{
