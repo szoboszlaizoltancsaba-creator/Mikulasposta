@@ -1,0 +1,30 @@
+body{
+    background-color: #F5EFDF;
+}
+
+h1{
+    color: #842637;
+    font-family: 'Arial', sans-serif;
+}
+
+p{
+    color: #545952;
+    font-family: 'Verdana', sans-serif;
+    line-height: 1.6;
+}
+
+a{
+    color: #406754;
+    text-decoration: none;
+}
+
+.tarolo{
+    background-color:#FFFAF0;
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.vilagoszold-tarolo{
+    background-color: #E2E8D5;
+}
